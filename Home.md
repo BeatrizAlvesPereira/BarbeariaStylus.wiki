@@ -1,4 +1,4 @@
-`<!DOCTYPE HTML>
+<!DOCTYPE HTML>
 <html>
     <head>
         <meta charset = "UTF-8">
@@ -30,5 +30,5 @@
             <a href = "tel:(61)99999-9999">Fale conosco no WhatsApp</a>
         </div>
     </body>
-</html>`
-![Site Barbearia Stylus](file:///C:/Beatrizhtml/Barbearia/barbearia.html)
+</html>
+![Barbearia_Site_Web_img](https://user-images.githubusercontent.com/67020645/180464224-8771f7f2-a23b-47da-b346-483fe50712fb.jpeg)
